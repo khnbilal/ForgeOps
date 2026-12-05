@@ -1,4 +1,7 @@
 # ForgeOps
+
+<img width="1091" height="588" alt="Screenshot 2026-12-05 at 3 13 35 PM" src="https://github.com/user-attachments/assets/bd42cda7-30f4-47ec-95a1-6853d6239e67" />
+
 ### A GitOps-Driven Self-Service Kubernetes Platform
 
 ForgeOps is a Kubernetes-based platform engineering project designed to standardize application deployments across development, UAT, and production environments.
